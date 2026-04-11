@@ -1486,3 +1486,15 @@ msgstr ""
 msgctxt "#33530"
 msgid "Connection name"
 msgstr ""
+
+msgctxt "#33540"
+msgid "Default adapter"
+msgstr ""
+
+msgctxt "#33541"
+msgid "Select default Bluetooth adapter"
+msgstr ""
+
+msgctxt "#33542"
+msgid "Device restart is now needed!"
+msgstr ""
